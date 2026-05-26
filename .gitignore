@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+*.log
+
+# FastAPI / Uvicorn
+*.pid
+
+# Alembic
+alembic/versions/*.pyc
+
+# Node / React
+node_modules/
+dist/
+build/
+.next/
+*.local
+
+# Env files
+.env
+.env.local
+.env.production
+!.env.example
+
+# Docker
+*.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Media / uploads (no subir archivos grandes)
+backend/uploads/
+backend/media/
+*.mp4
+*.gpx
+*.csv
+
+# PDFs generados
+backend/reports/
+
+# Database dumps
+*.sql.gz
+*.dump
